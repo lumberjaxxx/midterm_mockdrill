@@ -1,0 +1,14 @@
+C:\Users\Rex Gatchalian\Desktop\midterm_mock\midterm_mock\obj\Debug\net7.0\midterm_mock.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rex Gatchalian\Desktop\midterm_mock\midterm_mock\obj\Debug\net7.0\midterm_mock.AssemblyInfoInputs.cache
+C:\Users\Rex Gatchalian\Desktop\midterm_mock\midterm_mock\obj\Debug\net7.0\midterm_mock.AssemblyInfo.cs
+C:\Users\Rex Gatchalian\Desktop\midterm_mock\midterm_mock\obj\Debug\net7.0\midterm_mock.csproj.CoreCompileInputs.cache
+C:\Users\Rex Gatchalian\Desktop\midterm_mock\midterm_mock\bin\Debug\net7.0\midterm_mock.exe
+C:\Users\Rex Gatchalian\Desktop\midterm_mock\midterm_mock\bin\Debug\net7.0\midterm_mock.deps.json
+C:\Users\Rex Gatchalian\Desktop\midterm_mock\midterm_mock\bin\Debug\net7.0\midterm_mock.runtimeconfig.json
+C:\Users\Rex Gatchalian\Desktop\midterm_mock\midterm_mock\bin\Debug\net7.0\midterm_mock.dll
+C:\Users\Rex Gatchalian\Desktop\midterm_mock\midterm_mock\bin\Debug\net7.0\midterm_mock.pdb
+C:\Users\Rex Gatchalian\Desktop\midterm_mock\midterm_mock\obj\Debug\net7.0\midterm_mock.dll
+C:\Users\Rex Gatchalian\Desktop\midterm_mock\midterm_mock\obj\Debug\net7.0\refint\midterm_mock.dll
+C:\Users\Rex Gatchalian\Desktop\midterm_mock\midterm_mock\obj\Debug\net7.0\midterm_mock.pdb
+C:\Users\Rex Gatchalian\Desktop\midterm_mock\midterm_mock\obj\Debug\net7.0\midterm_mock.genruntimeconfig.cache
+C:\Users\Rex Gatchalian\Desktop\midterm_mock\midterm_mock\obj\Debug\net7.0\ref\midterm_mock.dll
